@@ -1,0 +1,17 @@
+body{
+    margin: 20px;
+}
+
+h3{
+    margin: 0 50% 0;
+}
+
+.chatbox{
+    border-radius: 20px;
+    padding: 20px;
+    background-color: aliceblue;
+}
+
+.msgbox{
+    background-color: aqua;
+}
